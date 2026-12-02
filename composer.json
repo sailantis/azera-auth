@@ -5,16 +5,18 @@
     "repositories": [
         {
             "type": "path",
-            "url": "../azera-framework"
+            "url": "../azera-framework",
+            "canonical": false
         },
         {
             "type": "path",
-            "url": "../clarity-engine"
+            "url": "../clarity-engine",
+            "canonical": false
         }
     ],
     "require": {
       "php": ">=8.2",
-        "sailantis/azera-framework": "^0.4.1 || dev-main",
+        "sailantis/azera-framework": "^0.7 || dev-main",
         "psr/log": "^3.0",
         "psr/event-dispatcher": "^1.0",
         "psr/simple-cache": "^3.0"
